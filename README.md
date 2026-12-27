@@ -8,9 +8,9 @@
 
 🛠 技术栈：TypeScript · Vue · Astro · Python · Node.js
 
-<p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NekoTC&theme=tokyonight" width="450" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=NekoTC&theme=tokyonight" width="300" />
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NekoTC&theme=default" width="380" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=NekoTC&theme=default" width="260" />
 </p>
 
 📫 找到我：
